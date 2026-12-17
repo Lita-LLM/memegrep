@@ -1,0 +1,28 @@
+AntiFeatures:
+  NonFreeNet:
+    en-US: Optional downloads use Hugging Face. Offline ZIP import is available.
+Categories:
+  - Gallery
+License: GPL-3.0-or-later
+SourceCode: https://github.com/Lita-LLM/memegrep
+IssueTracker: https://github.com/Lita-LLM/memegrep/issues
+
+AutoName: MemeGrep
+
+RepoType: git
+Repo: https://github.com/Lita-LLM/memegrep.git
+
+Builds:
+  - versionName: 0.4.0-beta3
+    versionCode: 8
+    commit: v0.4.0-beta3
+    subdir: app
+    gradle:
+      - yes
+    gradleprops:
+      - fdroid
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.4.0-beta3
+CurrentVersionCode: 8

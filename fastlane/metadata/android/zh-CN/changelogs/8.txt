@@ -1,0 +1,1 @@
+可从公开的 Hugging Face 仓库或 ZIP 文件导入兼容的 CLIP 和 SigLIP 2 模型，并在本地测试。

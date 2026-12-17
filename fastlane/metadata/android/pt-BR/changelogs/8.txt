@@ -1,0 +1,1 @@
+Importe e teste modelos CLIP ou SigLIP 2 compatíveis de um repositório público do Hugging Face ou de um ZIP.

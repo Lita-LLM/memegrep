@@ -1,0 +1,5 @@
+Encontre uma captura de tela por uma frase ou um vídeo pela descrição da cena. Pesquise nas fotos, GIFs e vídeos que você escolher e compartilhe vários resultados de uma só vez.
+
+Escolha um modelo visual e os idiomas do reconhecimento de texto. Importe um ZIP local ou baixe os modelos do Hugging Face. Depois, a pesquisa funciona offline. Você pode indexar apenas durante o carregamento.
+
+O índice e o histórico opcional ficam no aparelho. O envio de imagens reduzidas ao seu servidor doméstico vem desativado. Sem publicidade ou análise de uso.

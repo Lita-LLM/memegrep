@@ -1,0 +1,5 @@
+Finde einen Screenshot anhand eines Satzes oder ein Video anhand einer Szene. Durchsuche deine ausgewählten Fotos, GIFs und Videos und teile mehrere Treffer auf einmal.
+
+Wähle ein Bildmodell und Sprachen für die Texterkennung. Importiere Modelle als lokale ZIP-Datei oder lade sie auf Wunsch von Hugging Face herunter. Danach funktioniert die Suche offline. Die Indexierung kann auf die Ladezeit beschränkt werden.
+
+Index und optionaler Suchverlauf bleiben auf dem Gerät. Die Verarbeitung verkleinerter Bilder auf dem eigenen Server ist standardmäßig deaktiviert. Keine Werbung und keine Analyse-Tools.

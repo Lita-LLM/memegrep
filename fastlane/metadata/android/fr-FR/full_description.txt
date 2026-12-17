@@ -1,0 +1,5 @@
+Retrouvez une capture d’écran à partir d’une phrase ou une vidéo en décrivant une scène. Recherchez dans vos photos, GIF et vidéos et partagez plusieurs résultats à la fois.
+
+Choisissez un modèle visuel et les langues de reconnaissance de texte. Importez les modèles depuis un fichier ZIP local ou téléchargez-les depuis Hugging Face. La recherche fonctionne ensuite hors ligne. Vous pouvez limiter l’indexation aux périodes de charge.
+
+L’index et l’historique facultatif restent sur votre appareil. L’envoi d’images réduites à votre serveur personnel est désactivé par défaut. Sans publicité ni suivi d’audience.

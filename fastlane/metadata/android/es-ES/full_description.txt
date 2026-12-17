@@ -1,0 +1,5 @@
+Busca una captura por una frase o un vídeo por la descripción de una escena. Combina búsquedas en las fotos, GIF y vídeos que elijas y comparte varios resultados a la vez.
+
+Elige un modelo visual y los idiomas de reconocimiento de texto. Importa los modelos desde un ZIP local o descárgalos de Hugging Face. Después puedes buscar sin conexión. Puedes limitar la indexación a los periodos de carga.
+
+El índice y el historial opcional se guardan en el dispositivo. El envío de imágenes reducidas a tu servidor doméstico está desactivado por defecto. Sin anuncios ni analíticas.

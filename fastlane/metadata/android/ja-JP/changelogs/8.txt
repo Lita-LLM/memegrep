@@ -1,0 +1,1 @@
+公開 Hugging Face リポジトリまたは ZIP から対応する CLIP や SigLIP 2 を読み込み、端末でテストできます。

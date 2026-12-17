@@ -1,0 +1,1 @@
+Importez et testez des modèles CLIP ou SigLIP 2 compatibles depuis un dépôt public Hugging Face ou une archive ZIP.
