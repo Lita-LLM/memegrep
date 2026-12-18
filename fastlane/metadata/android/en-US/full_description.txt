@@ -1,0 +1,5 @@
+Remember the words on a screenshot, a shop name on a receipt or the scene in a video? Search the photos, GIFs and videos you choose. Combine descriptions, recognized text and filenames, compare individual models or look for similar pictures.
+
+Choose a visual model and the OCR languages you need. Import trusted ONNX packages from local ZIP files or download them from Hugging Face. Models are separate from the app. Search works offline once they are installed. Limit indexing to a sample, pause it or let it run while charging.
+
+Your index and optional search history stay on your device. Sending reduced frames to a home server is optional and off by default. No account, advertising or analytics. Share several results with another app or use MemeGrep as an Android media picker.

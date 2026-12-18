@@ -1,0 +1,1 @@
+Import a compatible CLIP or SigLIP 2 model from a public Hugging Face repository or ZIP. Preview the download, test it locally and reuse matching image vectors.

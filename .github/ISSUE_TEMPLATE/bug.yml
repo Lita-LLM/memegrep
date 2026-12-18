@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a problem with search, indexing or Android integration.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove names, paths, search history and keys. Do not attach your database or private images.
+        To report a privacy or security issue, email lita.lightweightaitools@atomicmail.io instead.
+  - type: textarea
+    id: report
+    attributes:
+      label: What happened?
+      description: Paste the reviewed feedback from MemeGrep or provide steps, expected results and actual results.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Version, Android and model names (optional)
+      description: Leave out device identifiers and account information.

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="search" android:shortcutShortLabel="@string/search"
+        android:icon="@android:drawable/ic_menu_search">
+        <intent android:action="dev.memegrep.SEARCH" android:targetPackage="@string/shortcut_package"
+            android:targetClass="dev.memegrep.MainActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="select" android:shortcutShortLabel="@string/select_many"
+        android:icon="@android:drawable/ic_menu_share">
+        <intent android:action="dev.memegrep.SELECT" android:targetPackage="@string/shortcut_package"
+            android:targetClass="dev.memegrep.MainActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="history" android:shortcutShortLabel="@string/recents"
+        android:icon="@android:drawable/ic_menu_recent_history">
+        <intent android:action="dev.memegrep.HISTORY" android:targetPackage="@string/shortcut_package"
+            android:targetClass="dev.memegrep.MainActivity"/>
+    </shortcut>
+</shortcuts>

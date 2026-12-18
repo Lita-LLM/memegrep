@@ -1,0 +1,1 @@
+공개 Hugging Face 저장소나 ZIP 파일에서 호환되는 CLIP 또는 SigLIP 2 모델을 가져와 기기에서 테스트할 수 있습니다.
